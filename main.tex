@@ -1,0 +1,171 @@
+% !TeX spellcheck = en_GB
+% !TeX program = pdflatex
+%
+% LuxSleek-CV 1.1 LaTeX template
+% Author: Andreï V. Kostyrka, University of Luxembourg
+%
+% 1.1: added tracking and letter-spacing for prettier lower caps, added `~` for language levels
+% 1.0: initial release
+%
+% This template fills the gap in the available variety of templates
+% by proposing something that is not a custom class, not using any
+% hard-coded settings deeply hidden in style files, and provides
+% a handful of custom command definitions that are as transparent as it gets.
+% Developed at the University of Luxembourg.
+%
+% *NOTHING IS HARCODED, and never should be.*
+%
+% Target audience: applicants in the IT industry, or business in general
+%
+% The main strength of this template is, it explicitly showcases how
+% to break the flow of text to achieve the most flexible right alignment
+% of dates for multiple configurations.
+
+\documentclass[11pt, a4paper]{article} 
+
+\usepackage[T1]{fontenc}     % We are using pdfLaTeX,
+\usepackage[utf8]{inputenc}  % hence this preparation
+\usepackage[british]{babel}  
+\usepackage[left = 0mm, right = 0mm, top = 0mm, bottom = 0mm]{geometry}
+\usepackage[stretch = 25, shrink = 25, tracking=true, letterspace=30]{microtype}  
+\usepackage{graphicx}        % To insert pictures
+\usepackage{xcolor}          % To add colour to the document
+\usepackage{marvosym}        % Provides icons for the contact details
+
+\usepackage{enumitem}        % To redefine spacing in lists
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 1pt, itemsep = 1pt, leftmargin = 6mm}
+
+\usepackage{FiraSans}        % Change this to use any font, but keep it simple
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{cvblue}{HTML}{304263}
+
+%%%%%%% USER COMMAND DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+% These are the real workhorses of this template
+\newcommand{\dates}[1]{\hfill\mbox{\textbf{#1}}} % Bold stuff that doesn’t got broken into lines
+\newcommand{\is}{\par\vskip.5ex plus .4ex} % Item spacing
+\newcommand{\smaller}[1]{{\small$\diamond$\ #1}}
+\newcommand{\headleft}[1]{\vspace*{3ex}\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+\newcommand{\headright}[1]{\vspace*{2.5ex}\textsc{\Large\color{cvblue}#1}\par%
+     \vspace*{-2ex}{\color{cvblue}\hrulefill}\par}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[colorlinks = true, urlcolor = white, linkcolor = white]{hyperref}
+
+\begin{document}
+
+% Style definitions -- killing the unnecessary space and adding the skips explicitly
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0pt}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column -- outer definition
+%  Left column -- top dark rectangle
+\colorbox{cvblue}{\begin{minipage}[t][5mm][t]{\textwidth}\null\hfill\null\end{minipage}}
+
+\vspace{-.2ex} % Eliminates the small gap
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax% Left margin provided explicitly
+\begin{minipage}[t][293mm][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex}
+
+\Large Princia Mirielle \textbf{\textsc{Ishimwe}} \normalsize 
+
+% Centering without extra vertical spacing
+\null\hfill\includegraphics[width=0.65\textwidth]{Biometric photo.JPG}\hfill\null
+
+\vspace*{0.5ex} % Extra space after the picture
+
+\headleft{About me}
+Aspiring \textbf{Software engineer} building a strong foundation in programming languages such as \textbf{Python,SQL} and \textbf{Rust in the future} . Curious, hardworking, reliable, I enjoy turning complex ideas into simple and practical solutions while continuously learning and growing through new experiences. Beyond technology, I am passionate about \textit{reading, traveling, discovering and learning new perspectives}, which contribute to my creativity, communication skills, and open-minded approach.
+
+\headleft{Contact details}
+\small % To fit more content
+\MVAt\ {\small ishimweprincia34@gmail.com} \\[0.4ex]
+\Mobilefone\ +49\,01\,52\,51\,84\,57\,51\\[0.5ex]
+\Letter\ 13407, Berlin
+\normalsize
+
+\headleft{Languages}
+%Year of birth: \textbf{1861} \\[0.5ex]
+\textbf{English}: Fluent \\[0.5ex]
+\textbf{French}: Fluent \\[0.5ex]
+\textbf{German}: A2 \\[0.5ex]
+\textbf{Kirundi}: Native \\[0.5ex]
+
+
+
+\headleft{Skills}
+\begin{itemize}
+\item Python( Intermediate)
+\item Sql
+\item Git( Foundational)
+\item HTML and CSS( Foundational)
+\item C( Foundational)
+\item Microsoft Excel, Microsoft Word, Microsoft Powepoint
+\item Canva and Capcut
+\item Problem Solving and Communication
+
+\end{itemize} 
+
+\end{minipage}%
+\kern0.09\textwidth\relax%%Right margin provided explicitly to stretch the colourbox
+}
+\end{minipage}% Right column
+\hskip2.5em% Left margin for the white area
+\begin{minipage}[t]{0.56\textwidth}
+\setlength{\parskip}{0.8ex}% Adds spaces between paragraphs; use \\ to add new lines without this space. Shrink this amount to fit more data vertically
+
+\vspace{2ex}
+
+\headright{Experience}
+
+\textbf{PROGRAMMER IN PYTHON}      \dates{Ongoing}\\
+
+\smaller{Learning and building day by day, one line of code at a time, coding small projects using the basics.}
+
+\is
+\smaller{Building beginner project in Python and aiming for bigger projects in the near future.} \\
+
+
+\textbf{VOLUNTEER} at \textit{BIT Berlin.}  \dates{October 2025} \\
+
+\smaller{Worked in the organisation of the #BITES25 an event for connecting and networking and managed to have hands on experience in communication and team management.}
+
+\is
+\smaller{Learned team management, team working, leadership and self-trust.} \\
+
+
+\textbf{SOCIAL MEDIA MANAGER} at \textit{BsquaredC podcast.}  \dates{January 2026- Now} \\
+
+\smaller{Responsible to make flyers, upload videos and make content for social media platform like linkedin, instagram using canva and capcut .}
+
+\is
+\smaller{Managing to export and edit podcasts in riverside and plan and schedule posts using Buffer.}
+
+\headright{Education}
+
+\textsc{Beng Software Engineering (Beng).} \textit{ Gisma University of Applied Science}. \dates{July 2025--Now} \\
+
+\is
+\textsc{High School Diploma in Mathematics, Physics and Technology,} \textit{from Don Bosco High School}.  \dates{2021--2024} \\
+
+\headright{Certifications}
+
+\smaller{\textsc{Introduction to Security on the Internet,}} \textit{Centre Nathanael de Jabe.} \\
+\is
+\smaller{\textsc{certificate of merit for being 2nd nationally in the physics olympiad,} \textit{provided by MENRS.}} \dates{2024} \\
+\is
+\smaller{\textsc{Microsoft Excel}, \textit {Coursera}}
+
+\headright{Hobbies}
+
+\textit{Reading, Traveling, Swimming, Discovering, Meditation}
+\end{minipage}
+
+\end{document}
